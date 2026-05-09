@@ -1,0 +1,9 @@
+# Backup files
+*.bak
+*.orig
+
+# Editor
+*.swp
+*~
+.DS_Store
+Thumbs.db

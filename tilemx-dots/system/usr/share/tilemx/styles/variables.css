@@ -1,0 +1,27 @@
+/* TileMX Brand Colors — Axolotl Palette */
+/* CSS Custom Properties + semantic tokens */
+
+:root {
+    /* Raw palette */
+    --axolotl-pink:        #F4A7B9;
+    --axolotl-magenta:     #C2185B;
+    --axolotl-lavender:    #CE93D8;
+    --axolotl-dark-purple: #4A148C;
+    --axolotl-blue:        #81D4FA;
+    --axolotl-teal:        #26C6DA;
+    --axolotl-slate:       #37474F;
+    --axolotl-cream:       #FFF8E1;
+
+    /* Semantic tokens */
+    --surface-primary:   var(--axolotl-slate);
+    --surface-secondary: var(--axolotl-dark-purple);
+    --text-primary:      var(--axolotl-cream);
+    --text-secondary:    var(--axolotl-lavender);
+    --accent-primary:    var(--axolotl-magenta);
+    --accent-secondary:  var(--axolotl-pink);
+    --border-default:    var(--axolotl-lavender);
+    --info:              var(--axolotl-blue);
+    --success:           var(--axolotl-teal);
+    --warning:           var(--axolotl-pink);
+    --error:             var(--axolotl-magenta);
+}

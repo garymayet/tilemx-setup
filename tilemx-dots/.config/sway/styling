@@ -1,0 +1,11 @@
+smart_gaps on
+default_border pixel 2
+smart_borders on
+gaps inner 6
+focus_on_window_activation focus
+font pango:Noto Sans 12
+
+# Brand colors applied to window decorations
+client.focused          $axl-lavender $axl-lavender $axl-slate $axl-lavender $axl-dark-purple
+client.focused_inactive $axl-slate     $axl-slate     $axl-slate $axl-lavender $axl-dark-purple
+client.unfocused        $axl-slate     $axl-slate     $axl-slate $axl-dark-purple $axl-dark-purple

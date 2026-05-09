@@ -1,0 +1,13 @@
+window {
+	background-color: #37474F;
+	font-size: 14px;
+	color: #FFF8E1;
+}
+
+#box-inner {
+	border-radius: 0px;
+	border-style: solid;
+	border-width: 2px;
+	border-color: #CE93D8;
+	padding: 10px;
+}

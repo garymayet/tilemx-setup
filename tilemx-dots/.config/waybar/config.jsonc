@@ -1,0 +1,218 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 30,
+
+    "modules-left": [
+        "custom/menu",
+        "sway/workspaces",
+        "sway/window"
+    ],
+    "modules-center": [
+        "custom/wf-recorder",
+        "sway/mode"
+    ],
+    "modules-right": [
+        "custom/install",
+        "tray",
+        "custom/playerctl",
+        "custom/help",
+        "custom/wlsunset",
+        "idle_inhibitor",
+        "sway/language",
+        "custom/dunst",
+        "custom/clipboard",
+        "cpu",
+        "memory",
+        "battery",
+        "network",
+        "bluetooth",
+        "pulseaudio",
+        "clock",
+        "custom/power"
+    ],
+
+    "sway/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "format": "{name}",
+        "persistent_workspaces": {
+            "1": [], "2": [], "3": [], "4": [], "5": []
+        }
+    },
+
+    "sway/window": {
+        "max-length": 50,
+        "tooltip": true
+    },
+
+    "sway/mode": {
+        "format": "<span style=\"italic\">{}</span>",
+        "tooltip": false
+    },
+
+    "custom/menu": {
+        "format": "",
+        "tooltip": false,
+        "on-click": "exec wofi --show drun --allow-images"
+    },
+
+    "custom/install": {
+        "format": " Instalar TileMX ",
+        "tooltip": false,
+        "on-click": "/usr/local/bin/tilemx-install"
+    },
+
+    "custom/playerctl": {
+        "format": "{}",
+        "exec": "playerctl metadata --format '{{icon}} {{artist}} - {{title}}' 2>/dev/null",
+        "return-type": "json",
+        "format-icons": {
+            "playing": "",
+            "paused": "",
+            "stopped": ""
+        },
+        "on-click": "playerctl play-pause",
+        "on-click-right": "playerctl next",
+        "max-length": 40,
+        "tooltip": false,
+        "interval": 2
+    },
+
+    "custom/help": {
+        "format": "",
+        "tooltip": false,
+        "on-click": "dunstify -t 5000 'TileMX Atajos' 'Win+Enter Terminal\nWin+D Lanzador\nWin+Q Cerrar\nWin+Shift+E Salir\nWin+1..0 Espacios\nWin+Shift+R Grabar'"
+    },
+
+    "custom/wlsunset": {
+        "format": "{icon}",
+        "tooltip": false,
+        "return-type": "json",
+        "exec": "/usr/share/tilemx/scripts/sunset.sh",
+        "on-click": "/usr/share/tilemx/scripts/sunset.sh",
+        "interval": "once"
+    },
+
+    "idle_inhibitor": {
+        "format": "{icon}",
+        "format-icons": {
+            "activated": "",
+            "deactivated": ""
+        }
+    },
+
+    "sway/language": {
+        "format": "{shortDescription}",
+        "min-length": 6
+    },
+
+    "custom/dunst": {
+        "format": "{icon}",
+        "tooltip": false,
+        "return-type": "json",
+        "exec": "/usr/share/tilemx/scripts/dunst.sh",
+        "on-click": "dunstctl set-paused toggle",
+        "interval": "once"
+    },
+
+    "custom/clipboard": {
+        "format": "",
+        "tooltip": false,
+        "on-click": "cliphist list | rofi -dmenu | cliphist decode | wl-copy",
+        "on-click-right": "cliphist wipe && echo cleared"
+    },
+
+    "cpu": {
+        "format": " {usage}%",
+        "interval": 5,
+        "tooltip": true,
+        "on-click": "foot btop",
+        "states": {
+            "warning": 70,
+            "critical": 90
+        }
+    },
+
+    "memory": {
+        "format": " {}%",
+        "interval": 30,
+        "tooltip": true,
+        "on-click": "foot btop",
+        "states": {
+            "warning": 70,
+            "critical": 90
+        }
+    },
+
+    "battery": {
+        "format": "{icon} {capacity}%",
+        "format-icons": ["", "", "", "", ""],
+        "format-charging": " {capacity}%",
+        "format-plugged": "",
+        "format-not-charging": "",
+        "states": {
+            "warning": 20,
+            "critical": 10
+        },
+        "on-click": "foot sh -c 'upower -i $(upower -e | grep -m1 BAT)'"
+    },
+
+    "network": {
+        "format-icons": ["󰤯", "󰤟", "󰤢", "󰤥", "󰤨"],
+        "format-wifi": " ({signalStrength}%)",
+        "format-ethernet": "",
+        "format-disconnected": "",
+        "tooltip-format-wifi": "{essid} — {ifname}: {ipaddr}",
+        "tooltip-format-ethernet": "{ifname}: {ipaddr}",
+        "tooltip-format-disconnected": "Disconnected",
+        "on-click": "nm-connection-editor",
+        "on-click-right": "foot nmtui"
+    },
+
+    "bluetooth": {
+        "format": "",
+        "format-disabled": "",
+        "format-no-controller": "",
+        "format-connected": " {num_connections}",
+        "tooltip-format": "{controller_alias}\t{controller_address}",
+        "tooltip-format-connected": "{controller_alias} — {num_connections} connected",
+        "on-click": "blueman-manager",
+        "on-click-right": "rfkill toggle bluetooth"
+    },
+
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-muted": " muted",
+        "format-icons": {
+            "default": ["", "", ""]
+        },
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "scroll-step": 5
+    },
+
+    "clock": {
+        "format": "{:%a %d %b  %H:%M}",
+        "tooltip-format": "<big>{:%B %Y}</big>\n<tt><small>{calendar}</small></tt>"
+    },
+
+    "custom/power": {
+        "format": "",
+        "tooltip": false,
+        "on-click": "nwg-bar"
+    },
+
+    "custom/wf-recorder": {
+        "format": "{icon}",
+        "tooltip": false,
+        "exec": "pgrep wf-recorder >/dev/null 2>&1 && echo '{\"icon\":\"\"}' || echo '{\"icon\":\"\"}'",
+        "return-type": "json",
+        "interval": 3,
+        "signal": 1
+    },
+
+    "tray": {
+        "icon-size": 18,
+        "spacing": 8
+    }
+}

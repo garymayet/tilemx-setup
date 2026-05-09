@@ -1,0 +1,26 @@
+# TileMX Sway Configuration
+# System locale: en_US.UTF-8
+# Keyboard layout: Latin American (latam)
+# TTY console keymap: la-latam1
+
+# Brand color scheme
+include $HOME/.config/sway/tilemx-colors.conf
+
+# Sway styling
+include $HOME/.config/sway/styling
+
+# Global variables
+include $HOME/.config/sway/variables
+
+# User variables
+include $HOME/.config/sway/variables.d/*.conf
+
+# Mode configs (keybindings)
+include $HOME/.config/sway/modes/*.conf
+
+# Drop-in configs (keyboard, touchpad, autostart, etc.)
+include $HOME/.config/sway/config.d/*.conf
+
+# nwg-displays generated (if exists)
+include $HOME/.config/sway/outputs
+include $HOME/.config/sway/workspaces

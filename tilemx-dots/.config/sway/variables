@@ -1,0 +1,69 @@
+# navigation
+set $mod Mod4
+set $left  h
+set $down  j
+set $up    k
+set $right l
+
+# terminal
+set $term foot
+
+# floating terminal
+set $term_float foot --app-id=floating_shell
+
+# app launcher (rofi combi: drun + run)
+set $menu rofi -show combi -modes combi -combi-modes "drun,run" -terminal "$term" -show-icons -font "Noto Sans 12"
+set $rofi_theme "* { background-color: #37474F; text-color: #FFF8E1; }"
+
+# notifications daemon
+set $dunst dunst
+
+# lock screen
+set $lock /usr/share/tilemx/scripts/lock.sh
+
+# brightness control
+set $brightness_up   brightnessctl set 10%+
+set $brightness_down brightnessctl set 10%-
+
+# volume control
+set $volume_up   wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+
+set $volume_down wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-
+set $volume_mute wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle
+
+# player control
+set $player_play   playerctl play-pause
+set $player_next   playerctl next
+set $player_prev   playerctl previous
+
+# workspace names
+set $ws1  1
+set $ws2  2
+set $ws3  3
+set $ws4  4
+set $ws5  5
+set $ws6  6
+set $ws7  7
+set $ws8  8
+set $ws9  9
+set $ws10 10
+
+# clipboard
+set $clipboard cliphist list | rofi -dmenu -theme-str "$rofi_theme" | cliphist decode | wl-copy
+
+# daemons
+set $polkit  /usr/libexec/polkit-mate-authentication-agent-1
+set $wlsunset wlsunset -l 19.4 -L -99.1
+# Default wallpaper has the keyboard cheatsheet baked in, on the right
+# panel — helps users migrating from KDE/GNOME find Sway shortcuts at a
+# glance. Swap to `tilemx-axolotl.png` (no panel) if you'd rather have a
+# clean axolotl background.
+set $swaybg swaybg -o '*' -i /usr/share/wallpapers/tilemx-axolotl-cheatsheet.png -m fill
+
+# nwg suite
+set $nwg_bar nwg-bar
+
+# system monitor
+set $btop btop
+
+# screen recording
+set $recorder /usr/share/tilemx/scripts/recorder.sh

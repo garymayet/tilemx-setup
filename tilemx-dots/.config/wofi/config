@@ -1,0 +1,10 @@
+# TileMX wofi defaults
+allow_images=true
+image_size=32
+width=600
+height=480
+prompt=Buscar app…
+columns=2
+location=center
+gtk_dark=true
+insensitive=true

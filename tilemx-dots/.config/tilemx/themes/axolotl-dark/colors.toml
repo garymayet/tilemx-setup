@@ -1,0 +1,24 @@
+# TileMX axolotl-dark — TOML palette for non-CSS consumers
+# (btop, neovim themes, scripts).
+
+accent     = "#C2185B"   # magenta — axolotl pink
+foreground = "#FFF8E1"   # cream
+background = "#37474F"   # slate
+cursor     = "#F4A7B9"   # pink
+
+color0  = "#37474F"
+color1  = "#C2185B"
+color2  = "#26C6DA"
+color3  = "#FFF8E1"
+color4  = "#81D4FA"
+color5  = "#CE93D8"
+color6  = "#26C6DA"
+color7  = "#FFF8E1"
+color8  = "#4A148C"
+color9  = "#F4A7B9"
+color10 = "#26C6DA"
+color11 = "#FFF8E1"
+color12 = "#81D4FA"
+color13 = "#CE93D8"
+color14 = "#26C6DA"
+color15 = "#FFF8E1"

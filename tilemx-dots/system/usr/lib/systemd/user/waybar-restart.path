@@ -1,0 +1,10 @@
+[Unit]
+Description=Automatically restart waybar when its configuration changes
+PartOf=waybar.service
+
+[Path]
+PathChanged=%h/.config/waybar
+PathChanged=%h/.config/waybar/colors
+
+[Install]
+WantedBy=paths.target

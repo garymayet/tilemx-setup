@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Install TileMX
+Name[es]=Instalar TileMX
+GenericName=System Installer
+GenericName[es]=Instalador del sistema
+Comment=Install the TileMX live system to disk
+Comment[es]=Instalar el sistema live de TileMX al disco
+Icon=/etc/calamares/branding/tilemx-sway/icon.png
+Exec=/usr/local/bin/tilemx-install
+Terminal=false
+StartupNotify=true
+Categories=Qt;System;
+Keywords=installer;install;calamares;

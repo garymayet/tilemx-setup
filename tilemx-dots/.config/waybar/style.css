@@ -1,0 +1,182 @@
+/* TileMX Waybar Style — colors come from the active theme.
+ * Inspired by omarchy: ~/.config/tilemx/current is a symlink to one of
+ * ~/.config/tilemx/themes/<theme>/. Repointing the symlink + reloading
+ * waybar (or any other consumer) re-themes everything.
+ */
+@import "../tilemx/current/colors.css";
+
+* {
+    border: none;
+    border-radius: 0;
+    /* JetBrainsMono Nerd Font ships every icon set we need (FA, MDI,
+     * Devicons, Powerline, Codicons). Noto Sans is the text fallback. */
+    font-family: "JetBrainsMono Nerd Font", "Noto Sans", "Font Awesome 5 Free", "Font Awesome 5 Brands";
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(55, 71, 79, 0.92);
+    color: @cream;
+    border-bottom: 2px solid @lavender;
+}
+
+#workspaces button {
+    padding: 0 6px;
+    background: transparent;
+    color: @blue;
+    border-bottom: 2px solid transparent;
+}
+
+#workspaces button.focused {
+    color: @cream;
+    border-bottom: 2px solid @magenta;
+}
+
+#workspaces button.urgent {
+    color: @cream;
+    border-bottom: 2px solid @magenta;
+}
+
+#window {
+    color: @cream;
+    padding: 0 8px;
+}
+
+#custom-menu {
+    color: @pink;
+    padding: 0 10px;
+}
+
+#custom-playerctl {
+    color: @pink;
+    padding: 0 8px;
+}
+
+#custom-help {
+    color: @lavender;
+    padding: 0 8px;
+}
+
+#custom-wlsunset {
+    color: @lavender;
+    padding: 0 8px;
+}
+
+#language {
+    color: @lavender;
+    padding: 0 8px;
+}
+
+#custom-dunst {
+    padding: 0 8px;
+}
+
+#custom-dunst.paused {
+    color: @teal;
+}
+
+#custom-dunst.active {
+    color: @cream;
+}
+
+#custom-clipboard {
+    color: @cream;
+    padding: 0 8px;
+}
+
+#clock {
+    color: @teal;
+    padding: 0 10px;
+}
+
+#pulseaudio {
+    color: @pink;
+    padding: 0 8px;
+}
+
+#network {
+    color: @blue;
+    padding: 0 8px;
+}
+
+#bluetooth {
+    color: @lavender;
+    padding: 0 8px;
+}
+
+#battery {
+    color: @teal;
+    padding: 0 8px;
+}
+
+#battery.warning {
+    color: @pink;
+}
+
+#battery.critical {
+    color: @magenta;
+    animation: blink 0.3s linear infinite;
+}
+
+#cpu {
+    color: @cream;
+    padding: 0 5px;
+}
+
+#cpu.warning {
+    color: @pink;
+}
+
+#cpu.critical {
+    color: @magenta;
+}
+
+#memory {
+    color: @cream;
+    padding: 0 5px;
+}
+
+#memory.warning {
+    color: @pink;
+}
+
+#memory.critical {
+    color: @magenta;
+}
+
+#tray {
+    padding: 0 6px;
+    background: transparent;
+}
+
+#idle_inhibitor {
+    color: @cream;
+    padding: 0 5px;
+}
+
+#custom-install {
+    color: @cream;
+    background: @magenta;
+    padding: 0 12px;
+    margin: 4px 8px 4px 0;
+    border-radius: 12px;
+}
+
+#custom-install:hover {
+    background: @dark-purple;
+}
+
+#custom-power {
+    color: @magenta;
+    padding: 0 12px;
+}
+
+#custom-wf-recorder {
+    color: @magenta;
+    padding: 0 8px;
+}
+
+@keyframes blink {
+    to { color: @cream; }
+}

@@ -1,0 +1,11 @@
+/* TileMX axolotl-dark — palette source of truth.
+ * Imported by waybar/style.css; can be re-imported by future themed apps.
+ */
+@define-color pink        #F4A7B9;
+@define-color magenta     #C2185B;
+@define-color lavender    #CE93D8;
+@define-color dark-purple #4A148C;
+@define-color blue        #81D4FA;
+@define-color teal        #26C6DA;
+@define-color slate       #37474F;
+@define-color cream       #FFF8E1;

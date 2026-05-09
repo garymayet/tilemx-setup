@@ -1,0 +1,21 @@
+# TileMX greetd configuration — live ISO variant.
+#
+# initial_session fires only on greetd's first run (it autologins the
+# `tilemx` user so the live ISO drops you straight into Sway, no login
+# prompt for a try-before-buy demo).
+#
+# default_session fires on every subsequent boot. Calamares' upstream
+# `displaymanager` module rewrites this file at install time without
+# the `initial_session` block — so the installed system gets a tuigreet
+# prompt that asks for the user/password Calamares created.
+
+[terminal]
+vt = 7
+
+[default_session]
+command = "tuigreet --remember --time --issue --asterisks --cmd start-sway"
+user = "_greetd"
+
+[initial_session]
+command = "start-sway"
+user = "tilemx"

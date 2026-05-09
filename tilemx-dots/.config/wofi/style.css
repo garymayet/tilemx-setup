@@ -1,0 +1,54 @@
+/* TileMX wofi — pulls colors from the active theme. */
+@import "../tilemx/current/colors.css";
+
+window {
+    margin: 0px;
+    border: 2px solid @magenta;
+    border-radius: 8px;
+    background-color: @slate;
+    font-family: "JetBrainsMono Nerd Font", "Noto Sans";
+    font-size: 14px;
+}
+
+#input {
+    margin: 8px;
+    padding: 8px;
+    background-color: rgba(255, 248, 225, 0.05);
+    border: 1px solid @lavender;
+    border-radius: 6px;
+    color: @cream;
+}
+
+#inner-box {
+    margin: 4px;
+    background-color: transparent;
+}
+
+#outer-box {
+    margin: 4px;
+    background-color: transparent;
+}
+
+#scroll {
+    margin: 0px;
+}
+
+#text {
+    margin: 4px;
+    color: @cream;
+}
+
+#entry {
+    padding: 4px 8px;
+    border-radius: 4px;
+    background-color: transparent;
+}
+
+#entry:selected {
+    background-color: @magenta;
+    color: @cream;
+}
+
+#entry image {
+    margin-right: 8px;
+}
